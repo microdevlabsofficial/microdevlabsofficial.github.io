@@ -2,7 +2,7 @@
   "latest_version": 5,
   "update_url": "https://play.google.com/store/apps/details?id=com.microdev.esp32ide",
   "force_update": false,
-  "whats_new": "• Beta Testing.",
+  "whats_new": "• Stable release.",
 
   "show_message": false,
   "message_id": 1,
