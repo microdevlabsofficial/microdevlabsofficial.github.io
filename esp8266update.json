@@ -1,0 +1,11 @@
+{
+  "latest_version": 1,
+  "update_url": "https://play.google.com/store/apps/details?id=com.microdev.esp8266ide",
+  "force_update": false,
+  "whats_new": "• Bug Fix.",
+
+  "show_message": true,
+  "message_id": 1,
+  "message_title": "Welcome to ESP8266 IDE! 🎉",
+  "message_text": "Welcome to ESP8266 IDE Compile-Upload!\n\nThank you for choosing our app. We're excited to be a part of your electronics and IoT development journey.\n\nWith ESP8266 IDE, you can write, compile, and upload your code directly from your Android device.\n\nOur goal is to make embedded development easier and more accessible, without requiring a PC.\n\nWe hope you enjoy using the app. Your support and feedback help us improve and bring you new features.\n\nHappy Coding! 🚀\n\n- MicroDev Labs"
+}
