@@ -2,7 +2,7 @@
   "latest_version": 1,
   "update_url": "https://play.google.com/store/apps/details?id=com.microdev.esp8266ide",
   "force_update": false,
-  "whats_new": "• Bug Fix.",
+  "whats_new": "• Fixed an issue where the Serial Monitor command input field was hidden behind the keyboard.\n• Improved Serial Monitor usability when entering and sending commands.\n• Minor bug fixes and performance improvements.",
 
   "show_message": true,
   "message_id": 1,
