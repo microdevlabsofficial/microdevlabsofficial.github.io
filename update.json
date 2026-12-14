@@ -2,7 +2,7 @@
   "latest_version": 68,
   "update_url": "https://play.google.com/store/apps/details?id=com.microdev.arduinoprox",
   "force_update": false,
-  "whats_new": "• Crash fix.\n• Performance improved.",
+  "whats_new": "• Improved Code Editor Stability – Enhanced editor performance and reliability for a smoother coding experience.\n• Enhanced Library Resolver – More robust and reliable library dependency resolution.\n• Expanded Library Support – Added support for more libraries.\n• Android 17 Support – Updated compatibility to support Android 17.",
 
   "show_message": false,
   "message_id": 7,
